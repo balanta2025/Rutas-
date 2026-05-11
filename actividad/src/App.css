@@ -1,0 +1,36 @@
+/* Organizar el Navbar */
+.main-nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  background: #333;
+  padding: 15px;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Estilo para el menú de categorías dentro de Productos */
+.category-menu {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.category-menu a {
+  padding: 8px 15px;
+  background-color: #eee;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #333;
+}
+
+/* El área donde aparece el contenido anidado */
+.nested-content {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-top: 10px;
+  background-color: #fafafa;
+}
